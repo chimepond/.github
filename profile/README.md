@@ -27,20 +27,22 @@ On macOS or Linux with Rust, FFmpeg including `ffplay`, `curl`, and `jq`,
 try Keys 30 on LLM Radio.
 
 ```sh
-git clone https://github.com/chimepond/jottune-render.git
+git clone https://github.com/nmicic/jottune-render.git
 cd jottune-render
 ./scripts/llmradio-demo.sh --preset keys30
 ```
 
 Press Space or Enter to switch the preset off and on while you listen.
-[Live DJ demo](https://github.com/chimepond/jottune-render#live-dj-demo) · [Visual guide](https://github.com/chimepond/jottune-render/blob/main/VISUAL_GUIDE.md)
+[Live DJ demo](https://github.com/nmicic/jottune-render#live-dj-demo) · [Visual guide](https://github.com/nmicic/jottune-render/blob/main/VISUAL_GUIDE.md)
 
 ## Repositories
 
+JotTune Synth and JotTune Render have moved to [Nenad Micic’s GitHub account](https://github.com/nmicic). ChimePond continues to host JotTune MCP and the tunes catalog.
+
 | Repository | What you’ll find |
 | --- | --- |
-| [jottune-synth](https://github.com/chimepond/jottune-synth) | The integer synthesis engine, command-line renderer, browser player and macOS player source. Start here to build the instrument or play a TL file. |
-| [jottune-render](https://github.com/chimepond/jottune-render) | Rust audio renderer for spatial stereo, binaural, Ambisonics, and 7.1.4 PCM. It also plays and streams authored TL songs. |
+| [jottune-synth](https://github.com/nmicic/jottune-synth) | The integer synthesis engine, command-line renderer, browser player and macOS player source. Start here to build the instrument or play a TL file. |
+| [jottune-render](https://github.com/nmicic/jottune-render) | Rust audio renderer for spatial stereo, binaural, Ambisonics, and 7.1.4 PCM. It also plays and streams authored TL songs. |
 | [jottune-mcp](https://github.com/chimepond/jottune-mcp) | Local MCP tools that let an AI agent compose, render, inspect and revise a song. |
 | [tunes](https://github.com/chimepond/tunes) | Complete TL songs and their catalog metadata. Download a record to play or study it. |
 
